@@ -5,6 +5,11 @@ I build interactive things for live streams and tools around the games I play.
 ### Projects
 
 - **[WANTED LIVE](https://github.com/yeonatan1232/wanted-live)**: an interactive TikTok LIVE overlay. A printing press makes a WANTED poster for every viewer, and the bounty grows live with likes, follows and gifts. Node.js + Vite, MIT.
+- **[tiktok-live-gift-streaks](https://github.com/yeonatan1232/tiktok-live-gift-streaks)**: counts TikTok LIVE gift streaks in real time, reporting what each gift event adds with no double counting and no waiting for the streak to end. Zero dependencies, MIT.
+
+### Contributions
+
+Fixes to the TikTok LIVE libraries I build on: [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector/pulls?q=author%3Ayeonatan1232) (Node.js) and [TikTokLive](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayeonatan1232) (Python).
 
 ### Interests
 
