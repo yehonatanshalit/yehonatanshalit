@@ -19,6 +19,7 @@ I build interactive things for live streams and tools around the games I play.
   - My unsigned-first gift list request ([#342](https://github.com/zerodytrash/TikTok-Live-Connector/pull/342)) was adopted by a maintainer in [#346](https://github.com/zerodytrash/TikTok-Live-Connector/pull/346).
 - **[AWS Device Farm action](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing)**: on Windows runners it did nothing and still reported success ([#89](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/pull/89)). Released in [v3.4](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/releases/tag/v3.4).
 - **[alpaca-py](https://github.com/alpacahq/alpaca-py)** (Alpaca's Python SDK): documentation on repeated news callbacks ([#952](https://github.com/alpacahq/alpaca-py/pull/952)).
+- **[HyperFrames](https://github.com/heygen-com/hyperframes)** (HeyGen's open-source video framework): `hyperframes beats` now finds the music track when it sits in a folder named `preview` ([#10134](https://github.com/heygen-com/hyperframes/pull/10134)).
 
 **Reported and fixed**
 
@@ -28,7 +29,7 @@ I build interactive things for live streams and tools around the games I play.
 
 - **[TikTokLive](https://github.com/isaackogan/TikTokLive)** (Python): session ID and TLS handling with sign servers ([#391](https://github.com/isaackogan/TikTokLive/pull/391), [#392](https://github.com/isaackogan/TikTokLive/pull/392)), and [four more fixes](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayehonatanshalit).
 - **alpaca-py**: websocket batch and timezone fixes ([#954](https://github.com/alpacahq/alpaca-py/pull/954), [#953](https://github.com/alpacahq/alpaca-py/pull/953)).
-- **[HyperFrames](https://github.com/heygen-com/hyperframes)** ([#10136](https://github.com/heygen-com/hyperframes/pull/10136), [#10134](https://github.com/heygen-com/hyperframes/pull/10134)), **critical** ([#639](https://github.com/addyosmani/critical/pull/639)) and **nodei.co** ([#84](https://github.com/rvagg/nodei.co/pull/84)): mostly Windows fixes of the kind winproof catches.
+- **HyperFrames** ([#10136](https://github.com/heygen-com/hyperframes/pull/10136)), **critical** ([#639](https://github.com/addyosmani/critical/pull/639)) and **nodei.co** ([#84](https://github.com/rvagg/nodei.co/pull/84)): mostly Windows fixes of the kind winproof catches.
 
 I use AI coding assistants, mainly Claude Code, and say so in my pull requests.
 
