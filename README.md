@@ -38,6 +38,7 @@ I build interactive things for live streams and tools around the games I play.
   - **[Backstage](https://github.com/backstage/backstage)**: `eslint --fix` crashed ([#37783](https://github.com/backstage/backstage/pull/37783)).
   - **[TanStack Router](https://github.com/TanStack/router)**: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300)).
   - **[React Native CLI](https://github.com/react-native-community/cli)**: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915)).
+  - **[Firebase CLI](https://github.com/firebase/firebase-tools)**: Next.js image optimization was not detected when deploying from Windows ([#11838](https://github.com/firebase/firebase-tools/pull/11838)).
 - **HyperFrames** ([#10136](https://github.com/heygen-com/hyperframes/pull/10136)), **critical** ([#639](https://github.com/addyosmani/critical/pull/639)) and **nodei.co** ([#84](https://github.com/rvagg/nodei.co/pull/84)): mostly Windows fixes of the kind winproof catches.
 
 I use AI coding assistants, mainly Claude Code, and say so in my pull requests.
