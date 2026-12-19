@@ -20,6 +20,7 @@ I build interactive things for live streams and tools around the games I play.
 - **[AWS Device Farm action](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing)**: on Windows runners it did nothing and still reported success ([#89](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/pull/89)). Released in [v3.4](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/releases/tag/v3.4).
 - **[alpaca-py](https://github.com/alpacahq/alpaca-py)** (Alpaca's Python SDK): documentation on repeated news callbacks ([#952](https://github.com/alpacahq/alpaca-py/pull/952)).
 - **[HyperFrames](https://github.com/heygen-com/hyperframes)** (HeyGen's open-source video framework): `hyperframes beats` now finds the music track when it sits in a folder named `preview` ([#10134](https://github.com/heygen-com/hyperframes/pull/10134)).
+- **[claude-mem](https://github.com/thedotmack/claude-mem)** (persistent memory for AI coding agents): iMessage setup could not finish on Windows ([#7488](https://github.com/thedotmack/claude-mem/pull/7488)).
 
 **Reported and fixed**
 
@@ -30,10 +31,11 @@ I build interactive things for live streams and tools around the games I play.
 - **[TikTokLive](https://github.com/isaackogan/TikTokLive)** (Python): session ID and TLS handling with sign servers ([#391](https://github.com/isaackogan/TikTokLive/pull/391), [#392](https://github.com/isaackogan/TikTokLive/pull/392)), and [four more fixes](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayehonatanshalit).
 - **alpaca-py**: websocket batch and timezone fixes ([#954](https://github.com/alpacahq/alpaca-py/pull/954), [#953](https://github.com/alpacahq/alpaca-py/pull/953)).
 - Windows bugs found with winproof:
-  - **[claude-mem](https://github.com/thedotmack/claude-mem)**: iMessage setup could not finish ([#7488](https://github.com/thedotmack/claude-mem/pull/7488)).
   - **[Ruflo](https://github.com/ruvnet/ruflo)**: worktree commands always failed ([#5447](https://github.com/ruvnet/ruflo/pull/5447)), and updates could not install ([#5448](https://github.com/ruvnet/ruflo/pull/5448)).
   - **[Payload](https://github.com/payloadcms/payload)**: `payload info` showed npm, pnpm and yarn as N/A ([#20650](https://github.com/payloadcms/payload/pull/20650)).
   - **[Nx](https://github.com/nrwl/nx)**: today's date was used instead of the workspace's creation date ([#38418](https://github.com/nrwl/nx/pull/38418)).
+  - **[Qwen Code](https://github.com/QwenLM/qwen-code)**: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481)).
+  - **[TanStack Router](https://github.com/TanStack/router)**: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300)).
   - **[React Native CLI](https://github.com/react-native-community/cli)**: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915)).
 - **HyperFrames** ([#10136](https://github.com/heygen-com/hyperframes/pull/10136)), **critical** ([#639](https://github.com/addyosmani/critical/pull/639)) and **nodei.co** ([#84](https://github.com/rvagg/nodei.co/pull/84)): mostly Windows fixes of the kind winproof catches.
 
