@@ -35,6 +35,7 @@ I build interactive things for live streams and tools around the games I play.
   - **[Payload](https://github.com/payloadcms/payload)**: `payload info` showed npm, pnpm and yarn as N/A ([#20650](https://github.com/payloadcms/payload/pull/20650)).
   - **[Nx](https://github.com/nrwl/nx)**: today's date was used instead of the workspace's creation date ([#38418](https://github.com/nrwl/nx/pull/38418)).
   - **[Qwen Code](https://github.com/QwenLM/qwen-code)**: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481)).
+  - **[Backstage](https://github.com/backstage/backstage)**: `eslint --fix` crashed ([#37783](https://github.com/backstage/backstage/pull/37783)).
   - **[TanStack Router](https://github.com/TanStack/router)**: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300)).
   - **[React Native CLI](https://github.com/react-native-community/cli)**: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915)).
 - **HyperFrames** ([#10136](https://github.com/heygen-com/hyperframes/pull/10136)), **critical** ([#639](https://github.com/addyosmani/critical/pull/639)) and **nodei.co** ([#84](https://github.com/rvagg/nodei.co/pull/84)): mostly Windows fixes of the kind winproof catches.
