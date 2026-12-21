@@ -32,6 +32,7 @@ CLI · ESLint and oxlint plugin · Claude Code plugin · GitHub Action · MIT
 | --- | --- |
 | [claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 123k | iMessage setup could not finish on Windows ([#7488](https://github.com/thedotmack/claude-mem/pull/7488)) |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) ⭐ 110k | `hyperframes beats` missed music in a folder named `preview` ([#10134](https://github.com/heygen-com/hyperframes/pull/10134)) |
+| [Mastra](https://github.com/mastra-ai/mastra) ⭐ 30k | Reported that `mastra build` and `mastra dev` failed with an absolute `--dir` on Windows ([#33965](https://github.com/mastra-ai/mastra/issues/33965)), fixed in [#34031](https://github.com/mastra-ai/mastra/pull/34031) |
 | [TikTok-Live-Connector](https://github.com/zerodytrash/TikTok-Live-Connector) ⭐ 2.4k | Cookies no longer sent over plain http first, timeouts respected, gift list cached ([#343](https://github.com/zerodytrash/TikTok-Live-Connector/pull/343), [#344](https://github.com/zerodytrash/TikTok-Live-Connector/pull/344), [#345](https://github.com/zerodytrash/TikTok-Live-Connector/pull/345)), released in v2.6.0 |
 | [alpaca-py](https://github.com/alpacahq/alpaca-py) ⭐ 1.6k | Documentation on repeated news callbacks ([#952](https://github.com/alpacahq/alpaca-py/pull/952)) |
 | [AWS Device Farm action](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing) | On Windows runners it did nothing and still reported success ([#89](https://github.com/aws-actions/aws-devicefarm-mobile-device-testing/pull/89)), released in v3.4 |
