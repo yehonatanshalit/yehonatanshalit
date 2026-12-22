@@ -50,6 +50,7 @@ Windows bugs found with winproof:
 - **[TanStack Router](https://github.com/TanStack/router)** ⭐ 15k: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300))
 - **[Firebase CLI](https://github.com/firebase/firebase-tools)** ⭐ 4.5k: Next.js image optimization was not detected when deploying from Windows ([#11838](https://github.com/firebase/firebase-tools/pull/11838))
 - **[React Native CLI](https://github.com/react-native-community/cli)** ⭐ 3k: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915))
+- **[jsii](https://github.com/aws/jsii)** ⭐ 2.9k, the engine behind AWS CDK in Python, Java and .NET: every bin script of a Python package failed to start, `projen` from PyPI included ([#5385](https://github.com/aws/jsii/pull/5385))
 - **[Ruflo](https://github.com/ruvnet/ruflo)**: worktree commands always failed ([#5447](https://github.com/ruvnet/ruflo/pull/5447)), and updates could not install ([#5448](https://github.com/ruvnet/ruflo/pull/5448))
 
 Also open: [HyperFrames #10136](https://github.com/heygen-com/hyperframes/pull/10136), [critical #639](https://github.com/addyosmani/critical/pull/639), [nodei.co #84](https://github.com/rvagg/nodei.co/pull/84), [alpaca-py #953](https://github.com/alpacahq/alpaca-py/pull/953) and [#954](https://github.com/alpacahq/alpaca-py/pull/954), and [six fixes to TikTokLive](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayehonatanshalit).
