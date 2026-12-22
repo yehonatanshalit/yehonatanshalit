@@ -43,6 +43,7 @@ CLI · ESLint and oxlint plugin · Claude Code plugin · GitHub Action · MIT
 Windows bugs found with winproof:
 
 - **[AWS Device Farm browser testing action](https://github.com/aws-actions/aws-devicefarm-browser-testing)**: on Windows runners it did nothing and still reported success, the same bug I fixed in the mobile action ([#63](https://github.com/aws-actions/aws-devicefarm-browser-testing/pull/63))
+- **[Parse Server](https://github.com/parse-community/parse-server)** ⭐ 21k: Cloud Code in an ES module project could not load at all ([#11014](https://github.com/parse-community/parse-server/pull/11014))
 - **[Payload](https://github.com/payloadcms/payload)** ⭐ 46k: `payload info` showed npm, pnpm and yarn as N/A ([#20650](https://github.com/payloadcms/payload/pull/20650))
 - **[Backstage](https://github.com/backstage/backstage)** ⭐ 35k: `eslint --fix` crashed ([#37783](https://github.com/backstage/backstage/pull/37783))
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** ⭐ 31k: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481))
