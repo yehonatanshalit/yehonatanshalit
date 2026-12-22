@@ -43,9 +43,11 @@ CLI · ESLint and oxlint plugin · Claude Code plugin · GitHub Action · MIT
 Windows bugs found with winproof:
 
 - **[AWS Device Farm browser testing action](https://github.com/aws-actions/aws-devicefarm-browser-testing)**: on Windows runners it did nothing and still reported success, the same bug I fixed in the mobile action ([#63](https://github.com/aws-actions/aws-devicefarm-browser-testing/pull/63))
+- **[Paperclip](https://github.com/paperclipai/paperclip)** ⭐ 123k: adapters and plugins could not be installed ([#26870](https://github.com/paperclipai/paperclip/pull/26870))
 - **[Serverless Framework](https://github.com/serverless/serverless)** ⭐ 47k: the cache of Python requirements was never cleaned ([#14280](https://github.com/serverless/serverless/pull/14280))
 - **[Payload](https://github.com/payloadcms/payload)** ⭐ 46k: `payload info` showed npm, pnpm and yarn as N/A ([#20650](https://github.com/payloadcms/payload/pull/20650))
 - **[Backstage](https://github.com/backstage/backstage)** ⭐ 35k: `eslint --fix` crashed ([#37783](https://github.com/backstage/backstage/pull/37783))
+- **[OpenCLI](https://github.com/jackwener/OpenCLI)** ⭐ 33k: half of the install script never ran ([#3079](https://github.com/jackwener/OpenCLI/pull/3079))
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** ⭐ 31k: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481))
 - **[Nx](https://github.com/nrwl/nx)** ⭐ 29k: today's date was used instead of the workspace's creation date ([#38418](https://github.com/nrwl/nx/pull/38418))
 - **[Parse Server](https://github.com/parse-community/parse-server)** ⭐ 21k: Cloud Code in an ES module project could not load at all ([#11014](https://github.com/parse-community/parse-server/pull/11014))
