@@ -43,11 +43,12 @@ CLI · ESLint and oxlint plugin · Claude Code plugin · GitHub Action · MIT
 Windows bugs found with winproof:
 
 - **[AWS Device Farm browser testing action](https://github.com/aws-actions/aws-devicefarm-browser-testing)**: on Windows runners it did nothing and still reported success, the same bug I fixed in the mobile action ([#63](https://github.com/aws-actions/aws-devicefarm-browser-testing/pull/63))
-- **[Parse Server](https://github.com/parse-community/parse-server)** ⭐ 21k: Cloud Code in an ES module project could not load at all ([#11014](https://github.com/parse-community/parse-server/pull/11014))
+- **[Serverless Framework](https://github.com/serverless/serverless)** ⭐ 47k: the cache of Python requirements was never cleaned ([#14280](https://github.com/serverless/serverless/pull/14280))
 - **[Payload](https://github.com/payloadcms/payload)** ⭐ 46k: `payload info` showed npm, pnpm and yarn as N/A ([#20650](https://github.com/payloadcms/payload/pull/20650))
 - **[Backstage](https://github.com/backstage/backstage)** ⭐ 35k: `eslint --fix` crashed ([#37783](https://github.com/backstage/backstage/pull/37783))
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** ⭐ 31k: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481))
 - **[Nx](https://github.com/nrwl/nx)** ⭐ 29k: today's date was used instead of the workspace's creation date ([#38418](https://github.com/nrwl/nx/pull/38418))
+- **[Parse Server](https://github.com/parse-community/parse-server)** ⭐ 21k: Cloud Code in an ES module project could not load at all ([#11014](https://github.com/parse-community/parse-server/pull/11014))
 - **[TanStack Router](https://github.com/TanStack/router)** ⭐ 15k: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300))
 - **[Firebase CLI](https://github.com/firebase/firebase-tools)** ⭐ 4.5k: Next.js image optimization was not detected when deploying from Windows ([#11838](https://github.com/firebase/firebase-tools/pull/11838))
 - **[React Native CLI](https://github.com/react-native-community/cli)** ⭐ 3k: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915))
