@@ -49,6 +49,8 @@ Windows bugs found with winproof:
 - **[Qwen Code](https://github.com/QwenLM/qwen-code)** ⭐ 31k: the WeChat channel could not send images ([#21481](https://github.com/QwenLM/qwen-code/pull/21481))
 - **[Nx](https://github.com/nrwl/nx)** ⭐ 29k: today's date was used instead of the workspace's creation date ([#38418](https://github.com/nrwl/nx/pull/38418))
 - **[Parse Server](https://github.com/parse-community/parse-server)** ⭐ 21k: Cloud Code in an ES module project could not load at all ([#11014](https://github.com/parse-community/parse-server/pull/11014))
+- **[React Email](https://github.com/resend/react-email)** ⭐ 20k: `email start` crashed ([#4037](https://github.com/resend/react-email/pull/4037))
+- **[Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt)** ⭐ 15k: the npm command stopped right away in PowerShell and cmd ([#34096](https://github.com/Koenkk/zigbee2mqtt/pull/34096))
 - **[TanStack Router](https://github.com/TanStack/router)** ⭐ 15k: some examples could not be installed or started ([#9300](https://github.com/TanStack/router/pull/9300))
 - **[Firebase CLI](https://github.com/firebase/firebase-tools)** ⭐ 4.5k: Next.js image optimization was not detected when deploying from Windows ([#11838](https://github.com/firebase/firebase-tools/pull/11838))
 - **[React Native CLI](https://github.com/react-native-community/cli)** ⭐ 3k: the Android device list crashed ([#2915](https://github.com/react-native-community/cli/pull/2915))
