@@ -59,7 +59,7 @@ Windows bugs found with winproof:
 - **[jsii](https://github.com/aws/jsii)** ⭐ 2.9k, the engine behind AWS CDK in Python, Java and .NET: every bin script of a Python package failed to start, `projen` from PyPI included ([#5385](https://github.com/aws/jsii/pull/5385))
 - **[Ruflo](https://github.com/ruvnet/ruflo)**: worktree commands always failed ([#5447](https://github.com/ruvnet/ruflo/pull/5447)), and updates could not install ([#5448](https://github.com/ruvnet/ruflo/pull/5448))
 
-Also open: [HyperFrames #10136](https://github.com/heygen-com/hyperframes/pull/10136), [critical #639](https://github.com/addyosmani/critical/pull/639), [nodei.co #84](https://github.com/rvagg/nodei.co/pull/84), [alpaca-py #953](https://github.com/alpacahq/alpaca-py/pull/953) and [#954](https://github.com/alpacahq/alpaca-py/pull/954), and [six fixes to TikTokLive](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayehonatanshalit).
+Also open: [HyperFrames #10136](https://github.com/heygen-com/hyperframes/pull/10136), [critical #639](https://github.com/addyosmani/critical/pull/639), [alpaca-py #953](https://github.com/alpacahq/alpaca-py/pull/953) and [#954](https://github.com/alpacahq/alpaca-py/pull/954), and [six fixes to TikTokLive](https://github.com/isaackogan/TikTokLive/pulls?q=author%3Ayehonatanshalit).
 
 ## 🎮 Other things I build
 
